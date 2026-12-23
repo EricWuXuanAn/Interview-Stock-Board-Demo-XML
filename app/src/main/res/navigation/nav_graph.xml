@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/startingFragment">
+
+    <fragment
+        android:id="@+id/startingFragment"
+        android:name="com.wuxuanan.interviewstockboardxml.ui.feature.strat.StartingFragment"
+        android:label="@string/navigation_start">
+        <action
+            android:id="@+id/action_startingFragment_to_marketFragment"
+            app:destination="@id/marketFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@id/startingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/marketFragment"
+        android:name="com.wuxuanan.interviewstockboardxml.ui.feature.market.MarketFragment"
+        android:label="@string/navigation_market">
+        <action
+            android:id="@+id/action_marketFragment_to_stockDetailFragment"
+            app:destination="@id/stockDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stockDetailFragment"
+        android:name="com.wuxuanan.interviewstockboardxml.ui.feature.stockDetail.StockDetailFragment"
+        android:label="@string/navigation_stock_detail">
+        <argument
+            android:name="code"
+            app:argType="string" />
+        <argument
+            android:name="name"
+            app:argType="string" />
+    </fragment>
+</navigation>

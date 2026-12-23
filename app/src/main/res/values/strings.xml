@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Interview Stock Board XML</string>
+    <string name="navigation_start">台股觀測</string>
+    <string name="navigation_market">行情</string>
+    <string name="navigation_stock_detail">個股詳情</string>
+    <string name="start_tagline">掌握台股行情・洞察市場脈動</string>
+    <string name="start_description">即時瀏覽上市個股價格與成交資訊，提供完整的股價、交易與估值數據，協助你更有效率地觀察台股。</string>
+    <string name="start_enter_market">進入行情</string>
+    <string name="market_top_bar_title">上市個股</string>
+    <string name="market_top_bar_subtitle">上市股票行情與交易資訊</string>
+    <string name="str_back">返回</string>
+    <string name="str_forward">前往</string>
+    <string name="str_filter_sort">篩選・排序</string>
+    <string name="str_stock_code">股票代碼</string>
+    <string name="str_stock_name">股票名稱</string>
+    <string name="str_trade_volume">成交股數</string>
+    <string name="str_trade_value">成交金額</string>
+    <string name="str_opening_price">開盤價</string>
+    <string name="str_highest_price">最高價</string>
+    <string name="str_lowest_price">最低價</string>
+    <string name="str_closing_price">收盤價</string>
+    <string name="str_change">漲跌價差</string>
+    <string name="str_transaction">成交筆數</string>
+    <string name="str_monthly_average">月均價</string>
+    <string name="str_dividend_yield">股息率</string>
+    <string name="str_dividend_yield_percent">股息率(%)</string>
+    <string name="str_pr_ratio">本益比</string>
+    <string name="str_pb_ratio">股價淨值比</string>
+    <string name="str_stock_price_and_trade_info">股價與交易資訊</string>
+    <string name="str_no_data">—</string>
+    <string name="str_change_precent_display">%1$s (%2$s%%)</string>
+    <string name="str_filter_sheet_title">排序方式</string>
+    <string name="stock_option_descending_default">是否降序排序</string>
+    <string name="str_confirm">確定</string>
+    <string name="str_stock_detail_top_title">%1$s %2$s</string>
+
+    <string name="stock_option_closing_price">收盤價</string>
+    <string name="stock_option_stock_code">股票代碼</string>
+    <string name="stock_option_monthly_average_price">月平均價</string>
+    <string name="stock_option_change_price">漲跌價差</string>
+    <string name="stock_option_traded_volumn">成交股數</string>
+    <string name="stock_option_traded_value">成交金額</string>
+    <string name="stock_option_transaction_count">成交比數</string>
+    <string name="stock_option_sheet_title">排序方式</string>
+</resources>

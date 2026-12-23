@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_stock_option_sheet"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="16dp">
+
+    <TextView
+        android:id="@+id/tv_sort_sheet_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/str_filter_sheet_title"
+        android:textColor="@color/color_0F172A"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_sheet_options"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingVertical="4dp"
+        tools:listitem="@layout/item_sheet_option"
+        tools:itemCount="5" />
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/cb_descending"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:buttonTint="@color/option_selection_tint"
+        app:buttonIconTint="@color/color_FFFFFF"
+        app:useMaterialThemeColors="false"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:paddingStart="4dp"
+        android:text="@string/stock_option_descending_default"
+        android:textColor="@color/color_0F172A"
+        android:textSize="14sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_confirm_sort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:minHeight="48dp"
+        android:fontFamily="sans-serif"
+        android:fontWeight="600"
+        android:text="@string/str_confirm"
+        android:textAllCaps="false"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="16sp"
+        app:backgroundTint="@color/color_1D4ED8"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

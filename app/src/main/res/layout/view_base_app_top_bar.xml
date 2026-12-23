@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@color/color_F8F5F1">
+
+    <LinearLayout
+        android:id="@+id/ll_top_bar_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp">
+
+        <ImageButton
+            android:id="@+id/ib_back_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="@color/color_F8F5F1"
+            android:contentDescription="@string/str_back"
+            android:visibility="gone"
+            tools:visibility="visible"/>
+
+        <TextView
+            android:id="@+id/tv_top_bar_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:textColor="@color/color_0F172A"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            tools:text="測試標題"/>
+
+        <FrameLayout
+            android:id="@+id/fl_right_action"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/ib_right_action_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/str_filter_sort"
+                android:padding="12dp"
+                android:src="@drawable/ic_filter_sort"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_top_bar_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp"
+        android:textColor="@color/color_475569"
+        android:textSize="14sp"
+        android:visibility="gone"
+        tools:text="上市股票行情與交易資訊"
+        tools:visibility="visible" />
+
+</LinearLayout>
